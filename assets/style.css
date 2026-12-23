@@ -68,3 +68,8 @@ footer {
     margin-top: auto;
     padding: 20px 0;
 }
+footer img {
+    background-color: white;
+    padding: 8px;
+    border-radius: 6px;
+}
