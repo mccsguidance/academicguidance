@@ -24,6 +24,23 @@ a {
     color: rgb(61, 60, 60);
 }
 
+.home-button {
+    display: inline-block;
+    margin: 16px 5%;
+    padding: 10px 16px;
+    border-radius: 4px;
+    background-color: white;
+    color: rgb(94, 4, 4);
+    font-family: sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.35);
+}
+
+.home-button:hover,
+.home-button:focus-visible {
+    background-color: #eeeeee;
+}
 
 /* card styling */
 .card-container {
